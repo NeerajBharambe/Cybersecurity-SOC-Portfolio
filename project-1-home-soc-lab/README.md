@@ -35,9 +35,9 @@ MITRE ATT&CK mapping.
 ![ATT&CK Heat Map](./Mitre-attack-map/mitre-heatmap.svg)
 
 ## Investigation Reports
-- [AIR-001 — SSH Brute Force](./reports/AIR-001-brute-force.pdf)
-- [AIR-002 — Port Scan](./reports/AIR-002-port-scan.pdf)
-- [AIR-003 — Account Creation](./reports/AIR-003-account-creation.pdf)
+- [AIR-001 — SSH Brute Force](./Reports/AIR-001 Brute Force.pdf)
+- [AIR-002 — Port Scan](./Reports/AIR-002 Network Port Scan.pdf)
+- [AIR-003 — Account Creation](./Reports/AIR-003 Backdoor Account Creation and Persistence.pdf)
 
 ## Skills Demonstrated
 - SIEM deployment and configuration (Wazuh)
