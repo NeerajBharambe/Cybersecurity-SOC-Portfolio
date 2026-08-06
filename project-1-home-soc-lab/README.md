@@ -13,7 +13,7 @@ MITRE ATT&CK mapping.
 - **Kali Linux** (2026.2) — attacker machine (Hydra, Nmap)
 - Network: VirtualBox Bridged Adapter
 
-![Lab Architecture](./screenshots/lab-architecture.png)
+![Lab Architecture](./lab-architecture.svg)
 
 ## Attacks Simulated
 
@@ -32,7 +32,7 @@ MITRE ATT&CK mapping.
 - 5 MITRE ATT&CK techniques mapped across 4 tactics
 
 ## MITRE ATT&CK Coverage
-![ATT&CK Heat Map](./mitre-attack-map/mitre-heatmap.png)
+![ATT&CK Heat Map](./Mitre-attack-map/mitre-heatmap.svg)
 
 ## Investigation Reports
 - [AIR-001 — SSH Brute Force](./reports/AIR-001-brute-force.pdf)
