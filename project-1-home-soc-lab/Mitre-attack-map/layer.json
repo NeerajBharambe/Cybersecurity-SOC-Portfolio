@@ -1,0 +1,168 @@
+{
+	"name": "Home SOC Lab - Attack Coverage",
+	"versions": {
+		"attack": "19",
+		"navigator": "5.3.2",
+		"layer": "4.5"
+	},
+	"domain": "enterprise-attack",
+	"description": "MITRE ATT&CK techniques detected during home SOC lab simulation — August 2026",
+	"filters": {
+		"platforms": [
+			"Linux"
+		]
+	},
+	"sorting": 0,
+	"layout": {
+		"layout": "side",
+		"aggregateFunction": "average",
+		"showID": true,
+		"showName": true,
+		"showAggregateScores": false,
+		"countUnscored": false,
+		"expandedSubtechniques": "annotated"
+	},
+	"hideDisabled": false,
+	"techniques": [
+		{
+			"techniqueID": "T1110",
+			"tactic": "credential-access",
+			"color": "",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": true
+		},
+		{
+			"techniqueID": "T1110.001",
+			"tactic": "credential-access",
+			"color": "#e24b4a",
+			"comment": "Detected via Wazuh Rule 5763 — SSHD brute force threshold exceeded. Tool: Hydra. Source IP: 192.168.0.107. 50+ failed authentication attempts in under 3 minutes.",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "T1046",
+			"tactic": "discovery",
+			"color": "#ef9f27",
+			"comment": "Detected via Nmap -sS -sV scan. All 65535 ports scanned. Open port found: 22/tcp OpenSSH 9.6p1. No Wazuh alert fired — detection gap identified. Recommend Suricata integration.",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "T1021",
+			"tactic": "lateral-movement",
+			"color": "",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": true
+		},
+		{
+			"techniqueID": "T1021.004",
+			"tactic": "lateral-movement",
+			"color": "#ef9f27",
+			"comment": "Detected via Wazuh Rule 5715 — successful SSH authentication from Kali (192.168.0.107) to victim (192.168.0.105). Attacker used victim credentials obtained during brute-force phase.",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "T1136",
+			"tactic": "persistence",
+			"color": "",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": true
+		},
+		{
+			"techniqueID": "T1136.001",
+			"tactic": "persistence",
+			"color": "#7f77dd",
+			"comment": "Detected via Wazuh Rule 5902 — new user added to system: backdoor-user. Shell: /bin/bash. Home directory created. Executed via sudo from victim account post-SSH access.",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "T1053",
+			"tactic": "persistence",
+			"color": "",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": true
+		},
+		{
+			"techniqueID": "T1053.003",
+			"tactic": "persistence",
+			"color": "#7f77dd",
+			"comment": "Cron job written to /etc/cron.d/suspicious-job referencing /tmp/payload.sh. Wazuh FIM monitoring was configured but alert timing delayed. File change confirmed via direct log inspection.",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "T1053",
+			"tactic": "execution",
+			"color": "",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": true
+		},
+		{
+			"techniqueID": "T1053",
+			"tactic": "privilege-escalation",
+			"color": "",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": true
+		}
+	],
+	"gradient": {
+		"colors": [
+			"#ff6666ff",
+			"#ffe766ff",
+			"#8ec843ff"
+		],
+		"minValue": 0,
+		"maxValue": 100
+	},
+	"legendItems": [
+		{
+			"color": "#e24b4a",
+			"label": "Credential Access — detected (Wazuh rule fired)"
+		},
+		{
+			"color": "#ef9f27",
+			"label": "Discovery / Lateral Movement — confirmed, detection gap"
+		},
+		{
+			"color": "#7f77dd",
+			"label": "Persistence — detected (Wazuh rule fired)"
+		}
+	],
+	"metadata": [],
+	"links": [],
+	"showTacticRowBackground": true,
+	"tacticRowBackground": "#f1efe8",
+	"selectTechniquesAcrossTactics": true,
+	"selectSubtechniquesWithParent": false,
+	"selectVisibleTechniques": false
+}

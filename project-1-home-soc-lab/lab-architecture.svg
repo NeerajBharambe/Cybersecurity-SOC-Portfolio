@@ -1,0 +1,151 @@
+<svg width="900" height="580" viewBox="0 0 900 580" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Arial, sans-serif">
+
+  <!-- Fixed white background — no theme dependency -->
+  <rect width="900" height="580" fill="#F8F9FA"/>
+
+  <!-- Title -->
+  <text x="450" y="36" text-anchor="middle" font-size="17" font-weight="600" fill="#1A1A2E">Home SOC Lab — Architecture</text>
+  <text x="450" y="56" text-anchor="middle" font-size="12" fill="#6B7280">VirtualBox · Bridged Adapter · 192.168.0.x subnet · Analyst: Neeraj</text>
+
+  <!-- VirtualBox boundary -->
+  <rect x="30" y="72" width="840" height="380" rx="14" fill="none" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="8 5"/>
+  <text x="450" y="68" text-anchor="middle" font-size="11" fill="#9CA3AF">VirtualBox Host — Bridged Network</text>
+
+  <!-- ═══ KALI VM ═══ -->
+  <rect x="60" y="96" width="210" height="230" rx="12" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.5"/>
+  <!-- Header -->
+  <rect x="60" y="96" width="210" height="44" rx="12" fill="#EF4444"/>
+  <rect x="60" y="120" width="210" height="20" fill="#EF4444"/>
+  <text x="165" y="114" text-anchor="middle" font-size="14" font-weight="600" fill="#FFFFFF">Kali Linux</text>
+  <text x="165" y="130" text-anchor="middle" font-size="11" fill="#FEE2E2">Attacker VM</text>
+  <!-- Tools -->
+  <rect x="80" y="152" width="170" height="32" rx="6" fill="#FFFFFF" stroke="#FCA5A5" stroke-width="1"/>
+  <text x="165" y="164" text-anchor="middle" font-size="11" font-weight="600" fill="#DC2626">Hydra</text>
+  <text x="165" y="177" text-anchor="middle" font-size="10" fill="#6B7280">SSH brute force</text>
+  <rect x="80" y="192" width="170" height="32" rx="6" fill="#FFFFFF" stroke="#FCA5A5" stroke-width="1"/>
+  <text x="165" y="204" text-anchor="middle" font-size="11" font-weight="600" fill="#DC2626">Nmap</text>
+  <text x="165" y="217" text-anchor="middle" font-size="10" fill="#6B7280">Port scan — T1046</text>
+  <rect x="80" y="232" width="170" height="32" rx="6" fill="#FFFFFF" stroke="#FCA5A5" stroke-width="1"/>
+  <text x="165" y="244" text-anchor="middle" font-size="11" font-weight="600" fill="#DC2626">SSH Client</text>
+  <text x="165" y="257" text-anchor="middle" font-size="10" fill="#6B7280">Persistence — T1136.001</text>
+  <!-- IP -->
+  <rect x="90" y="276" width="150" height="26" rx="5" fill="#FEE2E2"/>
+  <text x="165" y="293" text-anchor="middle" font-size="12" font-weight="600" fill="#991B1B">192.168.0.107</text>
+  <!-- Creds -->
+  <text x="165" y="316" text-anchor="middle" font-size="10" fill="#9CA3AF">kali / Kali@2026</text>
+
+  <!-- ═══ UBUNTU AGENT VM ═══ -->
+  <rect x="345" y="96" width="210" height="230" rx="12" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.5"/>
+  <!-- Header -->
+  <rect x="345" y="96" width="210" height="44" rx="12" fill="#7C3AED"/>
+  <rect x="345" y="120" width="210" height="20" fill="#7C3AED"/>
+  <text x="450" y="114" text-anchor="middle" font-size="14" font-weight="600" fill="#FFFFFF">Ubuntu Agent</text>
+  <text x="450" y="130" text-anchor="middle" font-size="11" fill="#EDE9FE">Victim VM</text>
+  <!-- Services -->
+  <rect x="365" y="152" width="170" height="32" rx="6" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="1"/>
+  <text x="450" y="164" text-anchor="middle" font-size="11" font-weight="600" fill="#5B21B6">OpenSSH Server</text>
+  <text x="450" y="177" text-anchor="middle" font-size="10" fill="#6B7280">Port 22 — attack surface</text>
+  <rect x="365" y="192" width="170" height="32" rx="6" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="1"/>
+  <text x="450" y="204" text-anchor="middle" font-size="11" font-weight="600" fill="#5B21B6">Wazuh Agent</text>
+  <text x="450" y="217" text-anchor="middle" font-size="10" fill="#6B7280">Forwards logs → port 1514</text>
+  <rect x="365" y="232" width="170" height="32" rx="6" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="1"/>
+  <text x="450" y="244" text-anchor="middle" font-size="11" font-weight="600" fill="#5B21B6">auth.log / syslog</text>
+  <text x="450" y="257" text-anchor="middle" font-size="10" fill="#6B7280">SSH events, user creation</text>
+  <!-- IP -->
+  <rect x="375" y="276" width="150" height="26" rx="5" fill="#EDE9FE"/>
+  <text x="450" y="293" text-anchor="middle" font-size="12" font-weight="600" fill="#4C1D95">192.168.0.105</text>
+  <!-- Creds -->
+  <text x="450" y="316" text-anchor="middle" font-size="10" fill="#9CA3AF">victim / Victim@2026</text>
+
+  <!-- ═══ WAZUH SERVER VM ═══ -->
+  <rect x="630" y="96" width="210" height="230" rx="12" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.5"/>
+  <!-- Header -->
+  <rect x="630" y="96" width="210" height="44" rx="12" fill="#16A34A"/>
+  <rect x="630" y="120" width="210" height="20" fill="#16A34A"/>
+  <text x="735" y="114" text-anchor="middle" font-size="14" font-weight="600" fill="#FFFFFF">Wazuh Server</text>
+  <text x="735" y="130" text-anchor="middle" font-size="11" fill="#DCFCE7">SIEM VM (OVA)</text>
+  <!-- Services -->
+  <rect x="650" y="152" width="170" height="32" rx="6" fill="#FFFFFF" stroke="#86EFAC" stroke-width="1"/>
+  <text x="735" y="164" text-anchor="middle" font-size="11" font-weight="600" fill="#15803D">Wazuh Manager</text>
+  <text x="735" y="177" text-anchor="middle" font-size="10" fill="#6B7280">Alert engine + rules</text>
+  <rect x="650" y="192" width="170" height="32" rx="6" fill="#FFFFFF" stroke="#86EFAC" stroke-width="1"/>
+  <text x="735" y="204" text-anchor="middle" font-size="11" font-weight="600" fill="#15803D">Wazuh Indexer</text>
+  <text x="735" y="217" text-anchor="middle" font-size="10" fill="#6B7280">OpenSearch log storage</text>
+  <rect x="650" y="232" width="170" height="32" rx="6" fill="#FFFFFF" stroke="#86EFAC" stroke-width="1"/>
+  <text x="735" y="244" text-anchor="middle" font-size="11" font-weight="600" fill="#15803D">Dashboard :443</text>
+  <text x="735" y="257" text-anchor="middle" font-size="10" fill="#6B7280">https://192.168.0.106</text>
+  <!-- IP -->
+  <rect x="660" y="276" width="150" height="26" rx="5" fill="#DCFCE7"/>
+  <text x="735" y="293" text-anchor="middle" font-size="12" font-weight="600" fill="#14532D">192.168.0.106</text>
+  <!-- Creds -->
+  <text x="735" y="316" text-anchor="middle" font-size="10" fill="#9CA3AF">admin / admin</text>
+
+  <!-- ═══ ATTACK ARROW: Kali → Agent ═══ -->
+  <defs>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M1 1L9 5L1 9" fill="none" stroke="#EF4444" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M1 1L9 5L1 9" fill="none" stroke="#16A34A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arr-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M1 1L9 5L1 9" fill="none" stroke="#94A3B8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <!-- Attack line -->
+  <line x1="272" y1="200" x2="342" y2="200" stroke="#EF4444" stroke-width="2" stroke-dasharray="6 3" marker-end="url(#arr-red)"/>
+  <rect x="281" y="182" width="52" height="16" rx="4" fill="#FEF2F2"/>
+  <text x="307" y="194" text-anchor="middle" font-size="10" font-weight="600" fill="#DC2626">ATTACKS</text>
+
+  <!-- Log forwarding line -->
+  <line x1="557" y1="200" x2="627" y2="200" stroke="#16A34A" stroke-width="2" marker-end="url(#arr-green)"/>
+  <rect x="559" y="182" width="64" height="16" rx="4" fill="#F0FDF4"/>
+  <text x="591" y="194" text-anchor="middle" font-size="10" font-weight="600" fill="#15803D">LOGS :1514</text>
+
+  <!-- ═══ ANALYST LAPTOP ═══ -->
+  <rect x="310" y="390" width="280" height="70" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="310" y="390" width="280" height="28" rx="10" fill="#1E293B"/>
+  <rect x="310" y="404" width="280" height="14" fill="#1E293B"/>
+  <text x="450" y="408" text-anchor="middle" font-size="12" font-weight="600" fill="#FFFFFF">Analyst Laptop</text>
+  <text x="450" y="430" text-anchor="middle" font-size="11" fill="#374151">Browser → https://192.168.0.106</text>
+  <text x="450" y="448" text-anchor="middle" font-size="10" fill="#9CA3AF">Wazuh dashboard · alert triage · investigation reports</text>
+
+  <!-- Laptop → Wazuh dashboard arrow -->
+  <path d="M590 390 Q662 360 690 328" stroke="#94A3B8" stroke-width="1.5" fill="none" stroke-dasharray="5 3" marker-end="url(#arr-gray)"/>
+  <text x="660" y="358" text-anchor="middle" font-size="10" fill="#9CA3AF">views alerts</text>
+
+  <!-- Laptop → Kali SSH arrow (analyst SSHs into Kali for attacks) -->
+  <path d="M310 420 Q220 400 165 328" stroke="#94A3B8" stroke-width="1.5" fill="none" stroke-dasharray="5 3" marker-end="url(#arr-gray)"/>
+  <text x="218" y="370" text-anchor="middle" font-size="10" fill="#9CA3AF">ssh (CMD)</text>
+
+  <!-- ═══ LEGEND ═══ -->
+  <rect x="30" y="482" width="840" height="82" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="56" y="502" font-size="12" font-weight="600" fill="#374151">Legend</text>
+
+  <!-- Red attack -->
+  <line x1="56" y1="522" x2="96" y2="522" stroke="#EF4444" stroke-width="2" stroke-dasharray="6 3" marker-end="url(#arr-red)"/>
+  <text x="104" y="526" font-size="11" fill="#374151">Attack traffic (Hydra, Nmap, SSH)</text>
+
+  <!-- Green logs -->
+  <line x1="310" y1="522" x2="350" y2="522" stroke="#16A34A" stroke-width="2" marker-end="url(#arr-green)"/>
+  <text x="358" y="526" font-size="11" fill="#374151">Log forwarding — Wazuh agent → manager (port 1514)</text>
+
+  <!-- Gray analyst -->
+  <line x1="620" y1="522" x2="660" y2="522" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="5 3" marker-end="url(#arr-gray)"/>
+  <text x="668" y="526" font-size="11" fill="#374151">Analyst access</text>
+
+  <!-- MITRE tags -->
+  <text x="56" y="552" font-size="11" font-weight="600" fill="#374151">MITRE ATT&amp;CK:  </text>
+  <rect x="168" y="539" width="82" height="18" rx="4" fill="#FEE2E2"/>
+  <text x="209" y="552" text-anchor="middle" font-size="10" font-weight="600" fill="#991B1B">T1110.001</text>
+  <rect x="258" y="539" width="56" height="18" rx="4" fill="#FEF3C7"/>
+  <text x="286" y="552" text-anchor="middle" font-size="10" font-weight="600" fill="#92400E">T1046</text>
+  <rect x="322" y="539" width="78" height="18" rx="4" fill="#FEF3C7"/>
+  <text x="361" y="552" text-anchor="middle" font-size="10" font-weight="600" fill="#92400E">T1021.004</text>
+  <rect x="408" y="539" width="82" height="18" rx="4" fill="#EDE9FE"/>
+  <text x="449" y="552" text-anchor="middle" font-size="10" font-weight="600" fill="#4C1D95">T1136.001</text>
+  <rect x="498" y="539" width="78" height="18" rx="4" fill="#EDE9FE"/>
+  <text x="537" y="552" text-anchor="middle" font-size="10" font-weight="600" fill="#4C1D95">T1053.003</text>
+
+</svg>
