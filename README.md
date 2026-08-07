@@ -1,5 +1,5 @@
 # SOC Cybersecurity Portfolio
-### Neeraj | Mumbai | Computer Engineering Graduate
+### Neeraj Bharambe | Mumbai | Computer Engineering Graduate
 
 A collection of self-initiated cybersecurity projects covering
 Security Operations (SOC).
