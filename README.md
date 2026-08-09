@@ -21,7 +21,7 @@ Built to demonstrate practical, hands-on skills.
 
 [→ View Project](./project-1-home-soc-lab/)
 
-
+---
 
 ### Project 2 — MITRE ATT&CK Threat Model: AIIMS Delhi Ransomware Attack
 > Analysed a real cyberattack on Indian critical infrastructure using MITRE ATT&CK
