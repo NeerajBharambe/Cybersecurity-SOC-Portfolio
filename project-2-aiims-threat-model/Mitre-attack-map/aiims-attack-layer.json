@@ -1,0 +1,259 @@
+{
+	"name": "AIIMS Delhi Ransomware Attack — ATT&CK Coverage",
+	"versions": {
+		"attack": "19",
+		"navigator": "5.3.2",
+		"layer": "4.5"
+	},
+	"domain": "enterprise-attack",
+	"description": "MITRE ATT&CK technique mapping for the AIIMS Delhi ransomware attack (November 2022). 15 techniques across 9 tactics. \nAnalyst: Neeraj. \nAugust 2026.",
+	"filters": {
+		"platforms": [
+			"Linux",
+			"Windows"
+		]
+	},
+	"sorting": 0,
+	"layout": {
+		"layout": "side",
+		"aggregateFunction": "average",
+		"showID": true,
+		"showName": true,
+		"showAggregateScores": false,
+		"countUnscored": false,
+		"expandedSubtechniques": "annotated"
+	},
+	"hideDisabled": true,
+	"techniques": [
+		{
+			"techniqueID": "T1566.001",
+			"tactic": "initial-access",
+			"color": "#E60D0D",
+			"comment": "CONFIRMED initial access. Malicious email attachment opened by AIIMS staff. Trojan executed on victim machine. No email sandbox in place. Source: NIC investigation, Nov 2022.",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "T1003",
+			"tactic": "credential-access",
+			"color": "#E60D0D",
+			"comment": "CONFIRMED. Mimikatz found on AIIMS servers post-incident. Used to dump Windows LSASS memory — extracted credentials enabled lateral movement across all servers. Source: CERT-In analysis.",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "T1486",
+			"tactic": "impact",
+			"color": "#E60D0D",
+			"comment": "CONFIRMED. Wammacry ransomware variant encrypted all files on 100+ servers simultaneously at ~7:00 AM on 23 Nov 2022. Main and backup servers both affected. Source: AIIMS official statement.",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "T1490",
+			"tactic": "impact",
+			"color": "#E60D0D",
+			"comment": "CONFIRMED. Backup servers on same unsegmented network — also encrypted. Recovery required 23 days + new physical servers from DRDO. Source: Ministry of Health Lok Sabha statement, Dec 2022.",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "T1078",
+			"tactic": "initial-access",
+			"color": "#EF9F27",
+			"comment": "CONFIRMED. Weak credentials across AIIMS systems. No MFA implemented. Harvested credentials via Mimikatz provided direct authenticated access to multiple servers.",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "T1078",
+			"tactic": "persistence",
+			"color": "#EF9F27",
+			"comment": "CONFIRMED. Weak credentials across AIIMS systems. No MFA implemented. Harvested credentials via Mimikatz provided direct authenticated access to multiple servers.",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "T1078",
+			"tactic": "privilege-escalation",
+			"color": "#EF9F27",
+			"comment": "CONFIRMED. Weak credentials across AIIMS systems. No MFA implemented. Harvested credentials via Mimikatz provided direct authenticated access to multiple servers.",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "T1204.002",
+			"tactic": "execution",
+			"color": "#EF9F27",
+			"comment": "CONFIRMED. AIIMS staff member opened malicious email attachment — triggered Trojan execution chain. No application whitelisting or macro blocking in place.",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "T1570",
+			"tactic": "lateral-movement",
+			"color": "#EF9F27",
+			"comment": "CONFIRMED. Malware tools (Mimikatz, ransomware) transferred across hospital network. No segmentation to block movement. All 100 servers reachable from initial entry point.",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "T1021",
+			"tactic": "lateral-movement",
+			"color": "#EF9F27",
+			"comment": "CONFIRMED. Harvested credentials used to authenticate to additional hospital servers remotely. Enabled access to e-Hospital main server and backup systems.",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "T1005",
+			"tactic": "collection",
+			"color": "#EF9F27",
+			"comment": "CONFIRMED. 40 million patient records accessed across hospital servers including VIP and political figures' health data. Dwell period allowed full data access before encryption.",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "T1489",
+			"tactic": "impact",
+			"color": "#EF9F27",
+			"comment": "CONFIRMED. e-Hospital system completely stopped for 23 days. OPD, billing, lab, radiology, emergency — all services down. 2,500+ bed hospital operated on paper only.",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "T1591",
+			"tactic": "reconnaissance",
+			"color": "#7F77DD",
+			"comment": "ASSESSED. Attackers targeted AIIMS specifically — NIC e-Hospital system publicly documented since 2011. Outdated infrastructure likely identified through open sources before attack.",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "T1059",
+			"tactic": "execution",
+			"color": "#7F77DD",
+			"comment": "ASSESSED. Trojan likely used scripting interpreter to execute commands post-compromise. Common with Windows Trojan payloads — inferred from attack chain.",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "T1547",
+			"tactic": "persistence",
+			"color": "#7F77DD",
+			"comment": "ASSESSED. Trojan required persistence across reboots during dwell period before ransomware execution. Standard Trojan persistence mechanism — inferred from multi-day dwell time.",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "T1547",
+			"tactic": "privilege-escalation",
+			"color": "#7F77DD",
+			"comment": "ASSESSED. Trojan required persistence across reboots during dwell period before ransomware execution. Standard Trojan persistence mechanism — inferred from multi-day dwell time.",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "T1046",
+			"tactic": "discovery",
+			"color": "#7F77DD",
+			"comment": "ASSESSED. Attackers mapped all 100 internal hospital servers before encryption. Network discovery necessary to identify backup servers and e-Hospital main server — inferred from scope of attack.",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "T1074",
+			"tactic": "collection",
+			"color": "#7F77DD",
+			"comment": "ASSESSED. Dwell period before ransomware execution suggests data was accessed and staged. 40 million records compromised implies deliberate collection phase, not incidental access.",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": false
+		},
+		{
+			"techniqueID": "T1204",
+			"tactic": "execution",
+			"color": "",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": true
+		},
+		{
+			"techniqueID": "T1566",
+			"tactic": "initial-access",
+			"color": "",
+			"comment": "",
+			"enabled": true,
+			"metadata": [],
+			"links": [],
+			"showSubtechniques": true
+		}
+	],
+	"gradient": {
+		"colors": [
+			"#ff6666ff",
+			"#ffe766ff",
+			"#8ec843ff"
+		],
+		"minValue": 0,
+		"maxValue": 100
+	},
+	"legendItems": [
+		{
+			"color": "#e60d0d",
+			"label": "Critical — confirmed by official sources"
+		},
+		{
+			"color": "#e6550d",
+			"label": "Confirmed — supporting evidence "
+		},
+		{
+			"color": "#756bb1",
+			"label": "Assessed — inferred from attack chain"
+		}
+	],
+	"metadata": [],
+	"links": [],
+	"showTacticRowBackground": false,
+	"tacticRowBackground": "#dddddd",
+	"selectTechniquesAcrossTactics": true,
+	"selectSubtechniquesWithParent": false,
+	"selectVisibleTechniques": false
+}
