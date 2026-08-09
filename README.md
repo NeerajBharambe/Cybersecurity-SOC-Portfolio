@@ -21,6 +21,19 @@ Built to demonstrate practical, hands-on skills.
 
 [→ View Project](./project-1-home-soc-lab/)
 
+
+### Project 2 — MITRE ATT&CK Threat Model: AIIMS Delhi Ransomware Attack
+> Analysed a real cyberattack on Indian critical infrastructure using MITRE ATT&CK
+
+- Reconstructed the full attack chain of the November 2022 AIIMS Delhi ransomware attack from public sources
+- Mapped 15 MITRE ATT&CK techniques across 9 tactics — Reconnaissance through Impact
+- Identified 7 critical security control gaps with ISO 27001 control mapping and remediation recommendations
+- Produced detection recommendations per technique including Wazuh rules, Windows Event IDs, and SIEM alerts
+- Documented regulatory implications under CERT-In 2022 directions, IT Act 2000, and DPDP Act 2023
+
+**Tools:** MITRE ATT&CK Navigator · ISO 27001:2022 · CERT-In Directions · DPDP Act 2023
+
+[→ View Project](./project-2-aiims-threat-model/)
 ---
 
 ## Contact
