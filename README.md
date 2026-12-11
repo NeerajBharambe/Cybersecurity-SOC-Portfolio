@@ -1,43 +1,43 @@
-# SOC Cybersecurity Portfolio
-### Neeraj Bharambe | Mumbai | Computer Engineering Graduate
+![Cybersecurity Portfolio — Neeraj Bharambe](assets/banner.svg)
 
-A collection of self-initiated cybersecurity projects covering
-Security Operations (SOC).
-Built to demonstrate practical, hands-on skills.
+<p align="center"><a href="https://github.com/NeerajBharambe">GitHub profile</a> · <a href="https://www.linkedin.com/in/neerajbharambe/">LinkedIn</a></p>
 
----
+# Cybersecurity & SOC Portfolio
 
-## Projects
+Two independent learning projects connecting technical security monitoring with governance and risk assessment.
 
-### Project 1 — Home SOC Lab with Wazuh SIEM
-> Simulated real cyberattacks and detected them using Wazuh SIEM
+| 2 case studies | 3 investigation reports | 5 lab ATT&CK mappings |
+|:---:|:---:|:---:|
+| Controlled lab and public-source research | SOC investigation documentation | Observed lab behaviours |
 
-- Built 3-VM lab (Wazuh Server + Ubuntu Agent + Kali Linux)
-- Ran SSH brute-force, port scan, and backdoor persistence attacks
-- Mapped 5 MITRE ATT&CK techniques across 4 tactics
-- Wrote 3 formal L1 analyst investigation reports
+## 01 — Home SOC Lab
 
-**Tools:** Wazuh · Kali Linux · Hydra · Nmap · MITRE ATT&CK Navigator · VirtualBox
+A controlled virtual lab using Wazuh SIEM, Ubuntu, Kali Linux and VirtualBox. Explores alert triage, incident documentation and detection gaps.
 
-[→ View Project](./project-1-home-soc-lab/)
+[Explore the SOC lab](project-1-home-soc-lab/README.md)
 
----
+![SOC lab architecture](project-1-home-soc-lab/lab-architecture.svg)
 
-### Project 2 — MITRE ATT&CK Threat Model: AIIMS Delhi Ransomware Attack
-> Analysed a real cyberattack on Indian critical infrastructure using MITRE ATT&CK
+**Selected deliverables:** [Investigation reports](project-1-home-soc-lab/Reports/) · [ATT&CK mapping](project-1-home-soc-lab/Mitre-attack-map/)
 
-- Reconstructed the full attack chain of the November 2022 AIIMS Delhi ransomware attack from public sources
-- Mapped 15 MITRE ATT&CK techniques across 9 tactics — Reconnaissance through Impact
-- Identified 7 critical security control gaps with ISO 27001 control mapping and remediation recommendations
-- Produced detection recommendations per technique including Wazuh rules, Windows Event IDs, and SIEM alerts
-- Documented regulatory implications under CERT-In 2022 directions, IT Act 2000, and DPDP Act 2023
+## 02 — AIIMS ransomware case study
 
-**Tools:** MITRE ATT&CK Navigator · ISO 27001:2022 · CERT-In Directions · DPDP Act 2023
+Public-source analysis of the 2022 AIIMS Delhi ransomware incident, exploring reported behaviours, possible control gaps, ISO 27001 mapping and remediation recommendations.
 
-[→ View Project](./project-2-aiims-threat-model/)
+[Explore the case study](project-2-aiims-threat-model/README.md)
 
----
+![AIIMS ATT&CK mapping](project-2-aiims-threat-model/Mitre-attack-map/aiims-attack-heatmap.svg)
 
-## Contact
-- LinkedIn: www.linkedin.com/in/neerajbharambe
-- Email: neerajpb20@gmail.com
+**Selected deliverables:** [Threat intelligence report](project-2-aiims-threat-model/TIR-001-AIIMS-Threat-Intelligence-Report.pdf) · [Timeline](project-2-aiims-threat-model/attack-timeline.xlsx) · [Sources](project-2-aiims-threat-model/sources.md)
+
+## Related enterprise GRC portfolio
+
+[Enterprise GRC & Information Security Management](https://github.com/NeerajBharambe/Enterprise-GRC-Portfolio) — seven integrated simulated modules spanning vendor risk, ISO 27001, audit, policies, continuity and SOC 2 readiness.
+
+## Scope
+
+The SOC project is a controlled learning lab, not a production engagement. The AIIMS project is public-source analytical research, not an investigation conducted for AIIMS. Technique mappings and control gaps are analytical assessments where not directly supported by confirmed evidence. DPDP Act 2023 considerations are retrospective, not a claim that the Act applied at the time of the 2022 incident.
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/neerajbharambe/) · [GitHub](https://github.com/NeerajBharambe)
